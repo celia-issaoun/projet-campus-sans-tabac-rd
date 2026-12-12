@@ -43,19 +43,13 @@ L'objectif : analyser les pratiques tabagiques des usagers de trois établisseme
 ## Quelques visualisations
 
 ### Opinion sur la mise en place d'un campus sans tabac
-![Opinion sur le campus sans tabac](images/opinion.png)
+![Opinion sur le campus sans tabac](images_cst/opinion_G+3.png)
 
 ### Exposition au tabagisme passif, globale et par campus
-![Exposition au tabagisme passif](images/tabagisme_passif.png)
-
-### Connaissance du dispositif selon le campus
-![Connaissance du dispositif](images/connaissance.png)
-
-### Endroits du campus où les personnes fument
-![Lieux de consommation](images/lieux.png)
+![Exposition au tabagisme passif](images_cst/tabagisme_passif_G+3.png)
 
 ### Analyse textuelle des réponses libres
-![Nuage de mots](images/nuage_mots.png)
+![Nuage de mots](images_cst/nuage_mots.png)
 
 ---
 
